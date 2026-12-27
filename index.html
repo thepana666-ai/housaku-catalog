@@ -9,7 +9,7 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-M78GPTTCYF',{send_page_view:true});</script>
 <meta name="format-detection" content="telephone=no">
 <meta name="theme-color" content="#1A2B4A">
-<title>禾賀企業有限公司</title>
+<title>禾賀企業｜日系柴油引擎大修零件現貨批發</title>
 <meta name="description" content="禾賀企業在台中，做日系商用車柴油引擎大修零件批發超過 30 年。活塞、汽缸套、波司、墊片包、渦輪、邦浦，現貨 18,000 多樣，歡迎同業調貨。">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="禾賀企業有限公司">
@@ -1228,9 +1228,11 @@ if (/^_{2}/.test(GEN)) GEN = '';
 /* 站名（設定沒給就維持頁面原本的「禾賀企業有限公司」；業主 2026-11-20：英文只留 Housaku） */
 var SITE_NAME = str(SITE.name) || str(SITE.site_name) || str(SITE.title) || '禾賀企業有限公司';
 var SITE_NAME_EN = str(SITE.name_en) || 'Housaku';
+/* 分頁標題＝檔頭 <title> 原字（業主 2026-12-28 選 A）。不可改回店名：Google 看的是程式跑完後的標題 */
+var PAGE_TITLE = document.title;
 function applySiteName() {
   var nm = LANG === 'en' ? SITE_NAME_EN : SITE_NAME;
-  document.title = nm;
+  document.title = LANG === 'en' ? SITE_NAME_EN : PAGE_TITLE;
   var sp = nm.split(/\s+/), main = nm, sub = '';
   if (LANG === 'en') { main = sp[0]; sub = sp.slice(1).join(' '); }
   else if (sp.length > 1) { main = sp[0]; sub = sp.slice(1).join(' '); }
