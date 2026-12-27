@@ -10,7 +10,7 @@
 <meta name="format-detection" content="telephone=no">
 <meta name="theme-color" content="#1A2B4A">
 <title>禾賀企業有限公司</title>
-<meta name="description" content="日系柴油引擎零件現貨 HINO FUSO ISUZU UD">
+<meta name="description" content="禾賀企業在台中，做日系商用車柴油引擎大修零件批發超過 30 年。活塞、汽缸套、波司、墊片包、渦輪、邦浦，現貨 18,000 多樣，歡迎同業調貨。">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="禾賀企業有限公司">
 <meta property="og:title" content="禾賀企業有限公司">
@@ -324,6 +324,8 @@ html.lock .totop{display:none}
 .allrow .go{color:var(--brass-ink);font-size:1.6rem;line-height:1}
 /* 店家資訊（地址／營業時間／回覆說明：設定有填才出現） */
 .store{margin:1.4rem 0 0;padding-top:.9rem;border-top:2px solid var(--rule)}
+.store h1.st-a{margin:.1rem 0;font-size:inherit;font-weight:inherit;line-height:inherit}
+.store .st-about{margin:.35rem 0 .5rem;max-width:44em;line-height:1.75}
 .store-top{margin:.8rem 0 0}
 .store-top .store{margin:0;padding-top:.6rem}
 .store-top .store p{margin:.1rem 0}
@@ -641,7 +643,7 @@ html.lock .fback{display:none}
 @media (prefers-reduced-motion:no-preference){.strip,.lb-strip{scroll-behavior:smooth}}
 </style>
 </head>
-<body data-gen="115/12/27">
+<body data-gen="115/12/28">
 <header class="hdr">
   <div class="top"><div class="gut"><div class="inner">
     <div class="hdrow">
@@ -669,7 +671,7 @@ html.lock .fback{display:none}
   <ol class="steps" aria-label="怎麼買"><li><span class="no">1.</span><span data-i18n="step1">按加入詢價單</span></li><li><span class="no">2.</span><span id="step3">分享至禾賀公司 LINE 聊天視窗詢價</span></li></ol>
 </div></div></div>
 
-<main class="main gut"><div class="inner" id="view"><noscript><p>這個頁面需要開啟 JavaScript 才能瀏覽。</p></noscript></div></main>
+<main class="main gut"><div class="inner" id="view"><noscript><p>禾賀企業在台中，做日系商用車柴油引擎大修零件批發超過 30 年。活塞、汽缸套、波司、墊片包、渦輪、邦浦，現貨 18,000 多樣，歡迎同業調貨。</p><p>這個頁面需要開啟 JavaScript 才能瀏覽。<a href="trade/">同業調貨</a> <a href="e/">依引擎找</a> <a href="n/">依品名找</a></p></noscript></div></main>
 <p class="sr" id="live" role="status" aria-live="polite"></p>
 <button type="button" class="fback" id="fback" hidden><span class="ar" aria-hidden="true">‹</span><span data-i18n="back">上一頁</span></button>
 <button type="button" class="totop" id="totop" aria-label="回到最上面" data-i18n-aria="totop">↑</button>
@@ -749,6 +751,7 @@ var I18N = {
     by_car: '依車種', by_name: '依品名', by_kind: '依類別', all_items: '全部商品', total_n: '共 {n} 項', n_brands: '廠牌', n_cars: '車種', n_names: '品名', n_kinds: '類',
     u_item: '項', u_item_after: '項', u_kind: '類', u_car: '車種', u_name: '品名', meta_n: '共 <b>{n}</b> {u}',
     loading: '正在載入商品資料…', load_err: '商品資料載入失敗，請檢查網路', load_err2: '商品資料載入失敗，請檢查網路後重新整理', retry: '再試一次', go_home: '回首頁',
+    about: '禾賀企業在台中，做日系商用車柴油引擎大修零件批發超過 30 年。活塞、汽缸套、波司、墊片包、渦輪、邦浦，現貨 {n} 多樣，歡迎同業調貨。',
     search_q: '搜尋「{q}」', not_found: '網站上找不到', hint_more: '問一下就知道',
     ask_line: '用 LINE 問：', q_open: '『', q_close_has: '』有沒有', see_car_pre: '看 ', see_car_post: ' 全部零件', see_name_pre: '看所有車種的 ', see_name_post: '', call: '打電話',
     col_photo: '照片', col_name: '品名', col_car: '車種', col_spec: '規格', col_brand: '品牌', col_qty: '數量', col_stock: '現有', in_inq: '已在詢價單', no_photo_t: '目前無照片，請洽電公司索取商品現狀照片',
@@ -778,6 +781,7 @@ var I18N = {
     by_car: 'By model', by_name: 'By part name', by_kind: 'By category', all_items: 'All items', total_n: '{n} items', n_brands: ' makes', n_cars: ' models', n_names: ' names', n_kinds: ' groups',
     u_item: 'items', u_item_after: ' items', u_kind: 'categories', u_car: 'models', u_name: 'part names', meta_n: '<b>{n}</b> {u}',
     loading: 'Loading catalog…', load_err: 'Could not load the catalog. Please check your connection.', load_err2: 'Could not load the catalog. Check your connection and reload.', retry: 'Try again', go_home: 'Home',
+    about: 'Housaku Enterprise (Taichung, Taiwan) has wholesaled Japanese commercial-vehicle diesel engine overhaul parts for 30+ years. Pistons, liners, bearings, gasket kits, turbochargers and pumps, {n}+ items in stock. Dealers welcome.',
     search_q: 'Search "{q}"', not_found: 'Not found on this site', hint_more: 'Just ask us.',
     ask_line: 'Ask on LINE: ', q_open: '"', q_close_has: '"?', see_car_pre: 'All ', see_car_post: ' parts', see_name_pre: '', see_name_post: ' for all models', call: 'Call',
     col_photo: 'Photo', col_name: 'Part', col_car: 'Model', col_spec: 'Spec', col_brand: 'Brand', col_qty: 'Qty', col_stock: 'Stock', in_inq: 'In inquiry', no_photo_t: 'No photo yet. Call us for a current photo.',
@@ -1487,11 +1491,17 @@ var NAME_ALIAS = [
 var VEHICLES = [
   [['CANTER', '堅達'], '4DR5 4DR51 4DR7 4D30 4D31 4D32 4D33 4D34 4D35 4D36 4M40 4M41 4M42 4M50 4M51 4P10'],
   [['FIGHTER'], '6D14 6D15 6D16 6D17 6D31 6M60 4M50'],
-  [['RANGER'], 'DM100 DQ100 EC100 W04D W06D W06E H07C H07D J05E J08C J08E A05C A09C P11C'],
-  [['DUTRO'], 'N04C W04D S05C S05D J05C J05D J05E 15B-FTE'],
+  [['RANGER', 'HINO500', '500系'], 'DM100 DQ100 EC100 W04D W06D W06E H07C H07D J05E J08C J08E A05C A09C P11C'],
+  [['DUTRO', 'HINO300', '300系'], 'N04C W04D S05C S05D J05C J05D J05E 15B-FTE'],
   [['ELF', '一路發', 'NPR', 'NQR', 'NKR', 'NLR', 'NMR'], 'C190 C220 C240 4BA1 4BB1 4BC1 4BC2 4BD1 4BD2 4BE1 4BG1 4JA1 4JB1 4JG2 4JH1 4JJ1 4HE1 4HF1 4HG1 4HL1 4HK1'],
   [['FORWARD'], '6BB1 6BD1 6BF1 6BG1 6HE1 6HH1 6HK1 6SD1 4HK1'],
-  [['CONDOR'], 'NE6 FE6 FD6 ED6 J08C J08E H07D EH700 GH5 GH7 4HK1']
+  [['CONDOR'], 'NE6 FE6 FD6 ED6 J08C J08E H07D EH700 GH5 GH7 4HK1'],
+  /* 大車（業主 2026-12-28 問「J08E、E13C、6M60 這些大車有沒有」）。台灣和泰叫 700 系＝PROFIA、500 系＝RANGER、300 系＝DUTRO；巨咖＝大陸慶鈴的 GIGA */
+  [['PROFIA', 'HINO700', '700系', 'SUPERDOLPHIN'], 'A09C E13C EF550 EF750 EK100 EM100 EP100 EV700 F17C F17D F17E F20C F21C K13C K13D P09C P11C V20C V21C V22C V22D V25C V26C'],
+  [['SUPERGREAT'], '6D22 6D24 6D40 6M70 6R10 6R20 6R30 6S10 8DC8 8DC9 8DC10 8DC11 8M20 8M21 8M22 10DC11 10M20 10M21 OM457 OM470'],
+  [['GIGA', '巨咖'], '6NX1 6QA1 6RB1 6SD1 6TE1 6UV1 6UZ1 6WA1 6WF1 6WG1 8PC1 8PD1 8PE1 8TD1 10PC1 10PD1 10PE1 10TD1 12PC1 12PD1 12PE1'],
+  [['QUON'], 'GE13 GH8 GH11 GH13 MD92 6UZ1'],
+  [['BIGTHUMB'], 'FE6 GE13 MD92 NF6 PE6 PF6 PG6 RE8 RE10 RF8 RF10 RG8 RH8 RH10']
 ];
 /* 泛稱：「引擎 4M40」「發動機零件 4D34」照字面找不到時，拿掉這種字再找一次 */
 var GENERIC = /^(?:引擎|發動机|柴油|零件|材料|卡車|貨車|ENGINE|PARTS?|TRUCK|DIESEL|エンジン)+$/;
@@ -1860,7 +1870,10 @@ function lhead(parts, count, unit, flip) {
 /* 首頁店家資訊與聯絡區：設定有填的才出現 */
 function storeInfo() {
   var h = '';
-  h += '<p class="st-a"><b>' + T('company') + '</b></p>';
+  /* 公司介紹（業主 2026-12-28 核准這段字）：首頁原本沒有一段像樣的文字，搜尋引擎看不懂在賣什麼。
+     樣數取千位往下（18,740 → 18,000 多樣）；同一段中文也寫在 <noscript> 和 meta description，由發布器填數字 */
+  var nAll = READY ? DATA.length : num(META.n);
+  h += '<h1 class="st-a"><b>' + T('company') + '</b></h1><p class="st-about">' + T('about', { n: (nAll >= 1000 ? Math.floor(nAll / 1000) * 1000 : nAll).toLocaleString('en-US') }) + '</p>';
   if (HOURS) h += '<p>' + T('hours') + esc(HOURS) + '</p>';
   if (REPLY_NOTE) h += '<p>' + esc(REPLY_NOTE) + '</p>';
   /* 靜態樞紐頁入口（爬蟲走得到的目錄；同業調貨專區）：業主 2026-11-02 拍板 A */
