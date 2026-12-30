@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://housaku.tw/</loc><lastmod>2026-12-30</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://housaku.tw/trade/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://housaku.tw/m/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://housaku.tw/e/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://housaku.tw/n/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://housaku.tw/trade/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://housaku.tw/m/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://housaku.tw/e/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://housaku.tw/n/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://housaku.tw/m/fuso/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://housaku.tw/m/hino/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://housaku.tw/m/hino/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://housaku.tw/m/isuzu/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://housaku.tw/m/%E5%85%B6%E4%BB%96/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://housaku.tw/m/nissan-ud/</loc><lastmod>2026-12-29</lastmod></url>
@@ -1481,7 +1481,7 @@
   <url><loc>https://housaku.tw/e/njk309v1/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://housaku.tw/e/nkr/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://housaku.tw/e/nnh-2785/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://housaku.tw/e/no4c/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://housaku.tw/e/no4c/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://housaku.tw/e/no4c-tn/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://housaku.tw/e/npr/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://housaku.tw/e/ns41/</loc><lastmod>2026-12-26</lastmod></url>
@@ -1915,7 +1915,7 @@
   <url><loc>https://housaku.tw/n/%E5%B0%8F%E6%B3%A2%E5%8F%B8/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://housaku.tw/n/%E5%A4%A7%E6%B3%A2%E5%8F%B8/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://housaku.tw/n/%E6%B4%BB%E5%A1%9E%E7%92%B0/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://housaku.tw/n/%E6%B1%BD%E7%BC%B8%E5%BA%8A%E5%A2%8A%E7%89%87/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://housaku.tw/n/%E6%B1%BD%E7%BC%B8%E5%BA%8A%E5%A2%8A%E7%89%87/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://housaku.tw/n/o%E5%9E%8B%E7%92%B0/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://housaku.tw/n/%E6%B1%BD%E7%BC%B8%E5%A5%97/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://housaku.tw/n/%E6%8E%92%E6%B1%BD%E9%96%80/</loc><lastmod>2026-12-26</lastmod></url>
@@ -10443,6 +10443,7 @@
   <url><loc>https://housaku.tw/p/galdj2r1i7/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://housaku.tw/p/fwi5e2mlvt/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://housaku.tw/p/ht5o0f8cj9/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://housaku.tw/p/vga68obsd0/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://housaku.tw/p/u4fe74n0gz/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://housaku.tw/p/t7tqcu8ctz/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://housaku.tw/p/xw376adsx3/</loc><lastmod>2026-12-26</lastmod></url>
